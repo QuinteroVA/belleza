@@ -1,6 +1,6 @@
 # Belleza Store — React + TypeScript + Tailwind CSS
 
-Migración del proyecto Angular a **React 18 + TypeScript + Tailwind CSS + Vite**.
+Proyecto de Gestión y Venta de Productos de Belleza.
 
 ## 🚀 Cómo ejecutar
 
@@ -50,18 +50,18 @@ src/
 
 ## 🔄 Equivalencias Angular → React
 
-| Angular                        | React                             |
-|-------------------------------|-----------------------------------|
-| `AppRoutingModule` + `RouterModule` | `useState<Page>` en `App.tsx`  |
-| `NgModule` / `declarations`   | Imports directos de componentes   |
-| `*ngFor`                      | `.map()` en JSX                   |
-| `*ngIf`                       | Operador ternario / `&&`          |
-| `[(ngModel)]`                 | `value` + `onChange`              |
-| `@Injectable` Service         | React Context                     |
-| `CanActivate` Guard           | Condicional en render             |
-| `HttpClientModule`            | `fetch` / API calls directos      |
-| `EventEmitter` / `@Output`    | Props de tipo función             |
-| `{{ variable }}`              | `{variable}` en JSX               |
+| Angular                             | React                             |
+|-------------------------------------|-----------------------------------|
+| `AppRoutingModule` + `RouterModule` | `useState<Page>` en `App.tsx`     |
+| `NgModule` / `declarations`         | Imports directos de componentes   |
+| `*ngFor`                            | `.map()` en JSX                   |
+| `*ngIf`                             | Operador ternario / `&&`          |
+| `[(ngModel)]`                       | `value` + `onChange`              |
+| `@Injectable` Service               | React Context                     |
+| `CanActivate` Guard                 | Condicional en render             |
+| `HttpClientModule`                  | `fetch` / API calls directos      |
+| `EventEmitter` / `@Output`          | Props de tipo función             |
+| `{{ variable }}`                    | `{variable}` en JSX               |
 
 ## 🔐 Credenciales de prueba
 
